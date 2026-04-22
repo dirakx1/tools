@@ -476,11 +476,13 @@ def find():
         i += 1
 find() #llamando funcion que encuentra porcentaje
 
-#utilizando api de wepay
-# download the Python SDK at https://github.com/wepay/Python-SDK o pipi install wepay
+# WePay API integration
+# SECURITY: Use environment variables for tokens — never commit secrets
+# Install SDK: pip install wepay
+# export WEPAY_ACCESS_TOKEN='your_token_here'
+import os
 from wepay import WePay
-wepay = WePay()
-wepay = WePay(production=False,access_token='STAGE_df1684a1c7b91f0de51b72e5890891b92d34e47fb3cb48d4dbd8d2a89fa253cc')
+wepay = WePay(production=False, access_token=os.environ.get('WEPAY_ACCESS_TOKEN'))
 response = wepay.call('/preapproval/create', {
 	'account_id': 161624111,
 	'period': 'monthly',

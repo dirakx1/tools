@@ -1,0 +1,38 @@
+# Environment and secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+config/secrets.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Ruby
+*.bundle
+vendor/bundle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Credentials and tokens (caught by gitlab/dirakx/etc — extends these)
+*token*
+*secret*
+*credential*
+*password*
+*wepay*
+*api_key*
+*apikey*
