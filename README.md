@@ -15,6 +15,11 @@ Merged repository containing notes, scripts, and documentation for the following
 | [python-ruby-scripts/](python-ruby-scripts) | Python & Ruby automation scripts |
 | [rabbitmq/](rabbitmq) | RabbitMQ — message broker, queues, exchanges |
 
+| [jenkins/](jenkins) | Jenkins CI/CD — pipelines, Jenkinsfile, docker integration |
+| [puppet/](puppet) | Puppet configuration management — manifests, modules |
+| [vault/](vault) | Vault by HashiCorp — secrets management, Consul clustering |
+| [Zabbix/](Zabbix) | Zabbix monitoring — setup, templates, agent configuration |
+
 ## Structure
 
 ```
@@ -91,3 +96,8 @@ This repo was merged from the following GitHub repos under [@dirakx1](https://gi
 - [dirakx1/Rabbitmq](https://github.com/dirakx1/Rabbitmq)
 - [dirakx1/Git](https://github.com/dirakx1/Git)
 - [dirakx1/Python-Ruby-Scripts](https://github.com/dirakx1/Python-Ruby-Scripts)
+- [dirakx1/Jenkins](https://github.com/dirakx1/Jenkins)
+- [dirakx1/Puppet](https://github.com/dirakx1/Puppet)
+- [dirakx1/Vault](https://github.com/dirakx1/Vault)
+- [dirakx1/Zabbix](https://github.com/dirakx1/Zabbix)
+
